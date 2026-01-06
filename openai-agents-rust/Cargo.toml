@@ -40,6 +40,9 @@ chrono = { version = "0.4", features = ["serde"] }
 [dev-dependencies]
 tokio-test = "0.4"
 
+[features]
+testing = []
+
 [[example]]
 name = "hello_world"
 path = "examples/hello_world.rs"

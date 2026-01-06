@@ -43,6 +43,10 @@ pub mod runner;
 pub mod tool;
 pub mod tracing_impl;
 
+// Mock provider for testing
+#[cfg(any(test, feature = "testing"))]
+pub mod mock_provider;
+
 // Re-exports for convenience
 pub use agent::{Agent, AgentBuilder};
 pub use error::{AgentsError, Result};
@@ -53,6 +57,10 @@ pub use openai::OpenAIProvider;
 pub use result::RunResult;
 pub use runner::Runner;
 pub use tool::{FunctionTool, Tool, ToolOutput};
+
+// Re-export mock provider for testing
+#[cfg(any(test, feature = "testing"))]
+pub use mock_provider::MockProvider;
 
 /// SDK version
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
