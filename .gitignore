@@ -148,3 +148,10 @@ cython_debug/
 
 # Redis database files
 dump.rdb
+
+# Rust
+/target/
+/openai-agents-rust/target/
+**/*.rs.bk
+Cargo.lock
+*.pdb
